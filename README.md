@@ -61,7 +61,7 @@
 
   <!-- PacMan -->
 
-  <div align="center">
+<div align="center">
   <img
     src="https://raw.githubusercontent.com/zAllan404/zAllan404/output/pacman-contribution-graph.svg"
     alt="Pacman Contribution Graph"
