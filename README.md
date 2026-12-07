@@ -2,11 +2,11 @@
 <div id="user-content-toc">
    <a href="#"">
             <h1>
-                <img src="https://github.com/zAllan404/zAllan404/blob/main/victini.webp" height=32px alt="Victini">
-                <img src ="https://github.com/zAllan404/zAllan404/blob/main/pikachu.webp" height=32px alt="Pikachu">
+                <img src="https://github.com/zAllan404/zAllan404/blob/main/victini.webp" height=44px alt="Victini">
+                <img src ="https://github.com/zAllan404/zAllan404/blob/main/pikachu.webp" height=44px alt="Pikachu">
                 <img src="https://img.shields.io/badge/Focamacho-%230d1117.svg?style=for-the-badge&logoColor=white" alt="Focamacho's Badge"/>
-                <img src ="https://github.com/zAllan404/zAllan404/blob/main/pikachu.webp" height=32px alt="Pikachu">
-                <img src="https://github.com/zAllan404/zAllan404/blob/main/victini.webp" height=32px alt="Victini">
+                <img src ="https://github.com/zAllan404/zAllan404/blob/main/pikachu.webp" height=44px alt="Pikachu">
+                <img src="https://github.com/zAllan404/zAllan404/blob/main/victini.webp" height=44px alt="Victini">
             </h1>
         </a>
 </div>
