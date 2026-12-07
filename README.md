@@ -4,7 +4,7 @@
             <h1>
                 <img src="https://github.com/zAllan404/zAllan404/blob/main/victini.webp" height=50px alt="Victini">
                 <img src ="https://github.com/zAllan404/zAllan404/blob/main/pikachu.webp" height=50px alt="Pikachu">
-                *zAllan404*
+                zAllan404
                 <img src ="https://github.com/zAllan404/zAllan404/blob/main/pikachu.webp" height=50px alt="Pikachu">
                 <img src="https://github.com/zAllan404/zAllan404/blob/main/victini.webp" height=50px alt="Victini">
             </h1>
