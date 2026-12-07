@@ -59,12 +59,22 @@
     <img align="center" alt="Chris-AWS" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
   </div>
 
-  <!-- PacMan -->
-
+<!-- PacMan -->
 <div align="center">
-  <img
-    src="https://raw.githubusercontent.com/zAllan404/zAllan404/output/pacman-contribution-graph.svg"
-    alt="Pacman Contribution Graph"
-    width="100%"
-  />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/zAllan404/zAllan404/output/pacman-contribution-graph-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/zAllan404/zAllan404/output/pacman-contribution-graph.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/zAllan404/zAllan404/output/pacman-contribution-graph.svg"
+      alt="Pacman Contribution Graph"
+      width="100%"
+    />
+  </picture>
 </div>
+
