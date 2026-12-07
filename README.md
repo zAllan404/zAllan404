@@ -6,11 +6,15 @@
 
 <!-- Presentation -->
 <p>
-  Hi 👋, I'm Chris! A passionate Data Science student from Brazil.
+👋 Hey! I'm Allan, passionate about technology and programming!
 
-  - 🌱 I’m currently studying Data Science and Computer Science at Harvard <img align="center" alt="html5" src="https://img.shields.io/badge/Edx-193A3E?style=for-the-badge&logo=edx&logoColor=white" />
+👨‍🎓 I'm currently studying Systems Development at SENAI, always looking to learn new things and improve my skills.
 
-  - 🔭 I am looking for my first job opportunity. My dream is to one day work with AI and Machine Learning.
+🖥️ I enjoy exploring new technologies, building projects, and discovering how things work.
+
+✌️ My dream is to become a Back-end or Full-stack Developer and work with what I love: technology and programming!
+
+👑 This is just the beginning of an epic journey... The beginning of a legend!
 </p>
 
 <!-- Dropdown -->
