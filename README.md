@@ -58,3 +58,13 @@
     <img align="center" alt="Bash" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg">
     <img align="center" alt="Chris-AWS" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
   </div>
+
+  <!-- PacMan -->
+
+  <div align="center">
+  <img
+    src="https://raw.githubusercontent.com/zAllan404/zAllan404/output/pacman-contribution-graph.svg"
+    alt="Pacman Contribution Graph"
+    width="100%"
+  />
+</div>
