@@ -35,7 +35,7 @@
 
 <!-- Socials -->
 
-<h2 align="center">🌐 Social media</h2>
+## 🌐 Social medias
 <div align="center">
    
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UC177sCc63-aazx2T3n1LGWg)
