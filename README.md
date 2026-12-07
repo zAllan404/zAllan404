@@ -12,7 +12,7 @@
 </div>
 
 <!-- Presentation -->
-<p>
+<p align="center">
 👋 Hey! I'm Allan, passionate about technology and programming!
 
 👨‍🎓 I'm currently studying Systems Development at SENAI, always looking to learn new things and improve my skills.
@@ -25,7 +25,7 @@
 </p>
 
 <!-- Dropdown -->
-<details>
+<details align="center">
   <summary>👨‍💻 More about me</summary>
 
   - 😃 I'm 15 years old and currently living in Brazil. I'm an intermediate English speaker and a beginner in Japanese. I enjoy learning new things, taking on different challenges, and overcoming my own limits. I'm always looking for opportunities to grow, improve, and become a better version of myself! \o/
