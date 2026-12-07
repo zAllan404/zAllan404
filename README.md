@@ -1,10 +1,10 @@
 <!--título-->
-<div id="user-content-toc">
+<div align="center">
    <a href="#"">
             <h1>
                 <img src="https://github.com/zAllan404/zAllan404/blob/main/victini.webp" height=50px alt="Victini">
                 <img src ="https://github.com/zAllan404/zAllan404/blob/main/pikachu.webp" height=50px alt="Pikachu">
-                zAllan404
+                *zAllan404*
                 <img src ="https://github.com/zAllan404/zAllan404/blob/main/pikachu.webp" height=50px alt="Pikachu">
                 <img src="https://github.com/zAllan404/zAllan404/blob/main/victini.webp" height=50px alt="Victini">
             </h1>
@@ -21,7 +21,7 @@
 
 ✌️ My dream is to become a Back-end or Full-stack Developer and work with what I love: technology and programming!
 
-👑 This is just the beginning of an epic journey... The beginning of a legend!
+👑 This is just the beginning of an epic journey... **The beginning of a legend!**
 </p>
 
 <!-- Dropdown -->
