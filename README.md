@@ -33,9 +33,17 @@
   - 🧘 In my free time, I enjoy watching anime, TV series, videos, and sleeping. I believe that our personal interests contribute to a more refined perception of things and problem-solving.
 </details>
 
-<!-- Links -->
-[![Youtube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UC177sCc63-aazx2T3n1LGWg)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/christian-oliveira-925532257/)
+<!-- Socials -->
+<h2 align="center">🌐 Connect with me</h2>
+
+<p align="center">
+  <a href="https://www.youtube.com/channel/UC177sCc63-aazx2T3n1LGWg">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
+  </a>
+  <a href="https://www.linkedin.com/in/christian-oliveira-925532257/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+</p>
 
 <!-- GIF -->
 <p align="center">
