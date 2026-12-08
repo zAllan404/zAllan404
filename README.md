@@ -88,8 +88,6 @@
    
 </div>
 
----
-
 <!-- Commits -->
 <h2 align="center">Commits</h2>
 
