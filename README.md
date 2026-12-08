@@ -11,6 +11,8 @@
     </a>
 </div>
 
+---
+
 <!-- Presentation -->
 <p align="center">
 👋 Hey! I'm Allan, passionate about technology and programming!
@@ -23,6 +25,8 @@
 
 👑 This is just the beginning of an epic journey... **The beginning of a legend!**
 </p>
+
+---
 
 <!-- Dropdown -->
 <details align="center">
@@ -52,6 +56,7 @@
   <img align="center" src="https://github.com/VariableBee/VariableBee/assets/77739311/4e9f41af-6b57-49a7-b15a-74322e96b4d7" alt="Gif">
 </p>
 
+---
 
 <!-- GitHub Stats -->
 <div align="center">
@@ -73,6 +78,8 @@
 
 
 </div>
+
+---
   
 <!-- Skills: Tools -->
 <div align="center">
@@ -85,8 +92,12 @@
    
 </div>
 
+---
+
 <!-- Commits -->
 <h2 align="center">Commits</h2>
+
+---
 
 <!-- PacMan -->
 <div align="center">
