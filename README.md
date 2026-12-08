@@ -33,6 +33,8 @@
   - 🧘 In my free time, I enjoy watching anime, TV series, videos, and sleeping. I believe that our personal interests contribute to a more refined perception of things and problem-solving.
 </details>
 
+---
+
 <!-- Socials Medias-->
 <div align="center">
 
