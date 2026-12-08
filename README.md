@@ -52,14 +52,12 @@
   <img align="center" src="https://github.com/VariableBee/VariableBee/assets/77739311/4e9f41af-6b57-49a7-b15a-74322e96b4d7" alt="Gif">
 </p>
 
+
 <!-- GitHub Stats -->
 <div align="center">
+  <h3>🐈‍⬛ GitHub Stats</h3>
 
-  <img width="495" height="180" src="https://github-stats-extended.vercel.app/api?username=zAllan404&show_icons=true&theme=radical&include_all_commits=true&bg_color=00000000"/>
-
-  <br>
-
-  <img width="495" height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=zAllan404&layout=compact&theme=radical&custom_title=Most%20Used%20Languages&card_width=495&bg_color=00000000"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=zAllan404&show_icons=true&theme=radical&include_all_commits=true"/>
 
 </div>
 
