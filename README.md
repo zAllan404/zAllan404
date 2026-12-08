@@ -54,11 +54,10 @@
 
 <!-- GitHub Stats -->
 <div align="center">
-  <h3>📊 GitHub Stats</h3>
+  <h3>🐈‍⬛ GitHub Stats</h3>
 
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=zAllan404&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zAllan404&layout=compact&theme=radical"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=zAllan404&show_icons=true&theme=radical&include_all_commits=true"/>
+  
 </div>
 
 <!-- Skills: Programming Languages -->
@@ -81,14 +80,6 @@
   <img align="center" alt="Git" height="50" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
   <img align="center" alt="VSCode" height="50" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg">
    
-</div>
-
-<!-- GitHub Stats -->
-<div align="center">
-  <h3>📊 GitHub Stats</h3>
-
-  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=zAllan404&show_icons=true&theme=radical&include_all_commits=true"/>
-  
 </div>
 
 <!-- Commits -->
