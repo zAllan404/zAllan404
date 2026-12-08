@@ -11,8 +11,6 @@
     </a>
 </div>
 
----
-
 <!-- Presentation -->
 <p align="center">
 👋 Hey! I'm Allan, passionate about technology and programming!
