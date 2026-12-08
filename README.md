@@ -55,14 +55,12 @@
 <!-- GitHub Stats -->
 <div align="center">
 
-  <img width="495" height="180" src="https://github-stats-extended.vercel.app/api?username=zAllan404&show_icons=true&theme=radical&include_all_commits=true"/>
+  <img width="495" height="180" src="https://github-stats-extended.vercel.app/api?username=zAllan404&show_icons=true&theme=radical&include_all_commits=true&bg_color=00000000"/>
 
   <br>
 
-  <img width="495" height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=zAllan404&layout=compact&theme=radical&custom_title=Most%20Used%20Languages&card_width=495"/>
+  <img width="495" height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=zAllan404&layout=compact&theme=radical&custom_title=Most%20Used%20Languages&card_width=495&bg_color=00000000"/>
 
-</div>
-  
 </div>
 
 <!-- Skills: Programming Languages -->
