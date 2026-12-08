@@ -1,20 +1,20 @@
 <!--Title-->
 <div align="center">
-    <table align="center" cellpadding="0" cellspacing="0" border="0">
+    <table align="center" cellpadding="0" cellspacing="0" border="0" frame="void" rules="none">
         <tr>
-            <td valign="middle">
+            <td valign="middle" style="border: none;">
                 <img src="https://github.com/zAllan404/zAllan404/blob/main/victini.webp" height="45px" alt="Victini">
             </td>
-            <td valign="middle">
+            <td valign="middle" style="border: none;">
                 <img src="https://github.com/zAllan404/zAllan404/blob/main/pikachu.webp" height="45px" alt="Pikachu">
             </td>
-            <td valign="middle">
+            <td valign="middle" style="border: none;">
                 <img src="https://readme-typing-svg.demolab.com?font=Cascadia+Code&size=26&pause=1000&color=FFF95B&center=true&vCenter=true&width=550&lines=Hello%2C+my+name+is+Allan+%3AD;A+very+warm+welcome+to+my+profile!" alt="Welcome">
             </td>
-            <td valign="middle">
+            <td valign="middle" style="border: none;">
                 <img src="https://github.com/zAllan404/zAllan404/blob/main/pikachu.webp" height="45px" alt="Pikachu">
             </td>
-            <td valign="middle">
+            <td valign="middle" style="border: none;">
                 <img src="https://github.com/zAllan404/zAllan404/blob/main/victini.webp" height="45px" alt="Victini">
             </td>
         </tr>
