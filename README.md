@@ -11,8 +11,6 @@
     </a>
 </div>
 
----
-
 <!-- Presentation -->
 <p align="center">
 👋 Hey! I'm Allan, passionate about technology and programming!
@@ -25,8 +23,6 @@
 
 👑 This is just the beginning of an epic journey... **The beginning of a legend!**
 </p>
-
----
 
 <!-- Dropdown -->
 <details align="center">
@@ -67,6 +63,8 @@
 
 </div>
 
+---
+
 <!-- Skills: Programming Languages -->
 <div align="center">
    
@@ -79,8 +77,6 @@
 
 </div>
 
----
-  
 <!-- Skills: Tools -->
 <div align="center">
    
@@ -96,8 +92,6 @@
 
 <!-- Commits -->
 <h2 align="center">Commits</h2>
-
----
 
 <!-- PacMan -->
 <div align="center">
