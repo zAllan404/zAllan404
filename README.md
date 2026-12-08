@@ -1,14 +1,24 @@
 <!--Title-->
 <div align="center">
-    <a href="#">
-        <h1 align="center">
-            <img src="https://github.com/zAllan404/zAllan404/blob/main/victini.webp" height="50px" alt="Victini">
-            <img src="https://github.com/zAllan404/zAllan404/blob/main/pikachu.webp" height="50px" alt="Pikachu">
-            <img src="https://readme-typing-svg.demolab.com?font=Cascadia+Code&size=26&pause=1000&color=FFF95B&center=true&vCenter=true&width=800&lines=Hello%2C+my+name+is+Allan+%3AD;A+very+warm+welcome+to+my+profile!" alt="Welcome">
-            <img src="https://github.com/zAllan404/zAllan404/blob/main/pikachu.webp" height="50px" alt="Pikachu">
-            <img src="https://github.com/zAllan404/zAllan404/blob/main/victini.webp" height="50px" alt="Victini">
-        </h1>
-    </a>
+    <table align="center" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+            <td valign="middle">
+                <img src="https://github.com/zAllan404/zAllan404/blob/main/victini.webp" height="45px" alt="Victini">
+            </td>
+            <td valign="middle">
+                <img src="https://github.com/zAllan404/zAllan404/blob/main/pikachu.webp" height="45px" alt="Pikachu">
+            </td>
+            <td valign="middle">
+                <img src="https://readme-typing-svg.demolab.com?font=Cascadia+Code&size=26&pause=1000&color=FFF95B&center=true&vCenter=true&width=550&lines=Hello%2C+my+name+is+Allan+%3AD;A+very+warm+welcome+to+my+profile!" alt="Welcome">
+            </td>
+            <td valign="middle">
+                <img src="https://github.com/zAllan404/zAllan404/blob/main/pikachu.webp" height="45px" alt="Pikachu">
+            </td>
+            <td valign="middle">
+                <img src="https://github.com/zAllan404/zAllan404/blob/main/victini.webp" height="45px" alt="Victini">
+            </td>
+        </tr>
+    </table>
 </div>
 
 <!-- Presentation -->
