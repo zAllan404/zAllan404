@@ -4,7 +4,7 @@
             <h1>
                 <img src="https://github.com/zAllan404/zAllan404/blob/main/victini.webp" height=50px alt="Victini">
                 <img src ="https://github.com/zAllan404/zAllan404/blob/main/pikachu.webp" height=50px alt="Pikachu">
-                [![Typing SVG](https://readme-typing-svg.demolab.com?font=Cascadia+Code&pause=1000&color=FFF95B&width=435&lines=Hello%2C+my+name+is+Allan+%3A%29;A+very+warm+welcome+to+my+profile+%3AD)](https://git.io/typing-svg)
+                 <img src="https://readme-typing-svg.demolab.com?font=Cascadia+Code&pause=1000&color=FFF95B&width=435&lines=Hello%2C+my+name+is+Allan+%3A%29;A+very+warm+welcome+to+my+profile+%3AD)](https://git.io/typing-svg" alt="Welcome">
                 <img src ="https://github.com/zAllan404/zAllan404/blob/main/pikachu.webp" height=50px alt="Pikachu">
                 <img src="https://github.com/zAllan404/zAllan404/blob/main/victini.webp" height=50px alt="Victini">
             </h1>
