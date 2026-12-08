@@ -1,4 +1,4 @@
-<!--título-->
+<!--Title-->
 <div align="center">
    <a href="#"">
             <h1>
@@ -35,12 +35,14 @@
 
 
 ## 🌐 Social medias
-<!-- Socials -->
+<!-- Socials Medias-->
 <div align="center">
    
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@zAllan404)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/allan-dantas-abreu-9b7007455/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zAllan404)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:allan.abreu@edu.senai.br)
+
 
 </div>
 
