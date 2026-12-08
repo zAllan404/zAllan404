@@ -85,11 +85,11 @@
 
 <!-- GitHub Stats -->
 <div align="center">
+  <h3>📊 GitHub Stats</h3>
 
-  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=zAllan404&show_icons=true&theme=tokyonight&include_all_commits=true"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=zAllan404&show_icons=true&theme=radical&include_all_commits=true"/>
 
   <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=zAllan404&layout=compact&theme=radical"/>
-
 </div>
 
 <!-- Commits -->
