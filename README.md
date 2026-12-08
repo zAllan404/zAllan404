@@ -52,6 +52,15 @@
   <img align="center" src="https://github.com/VariableBee/VariableBee/assets/77739311/4e9f41af-6b57-49a7-b15a-74322e96b4d7" alt="Gif">
 </p>
 
+<!-- GitHub Stats -->
+<div align="center">
+  <h3>📊 GitHub Stats</h3>
+
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=zAllan404&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zAllan404&layout=compact&theme=radical"/>
+</div>
+
 <!-- Skills: Programming Languages -->
 <div align="center">
    
