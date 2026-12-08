@@ -57,7 +57,7 @@
 <div align="center">
   <h3>🐈‍⬛ GitHub Stats</h3>
 
-  <img height="215em" src="https://github-stats-extended.vercel.app/api?username=zAllan404&show_icons=true&theme=radical&include_all_commits=true"/>
+  <img height="245em" src="https://github-stats-extended.vercel.app/api?username=zAllan404&show_icons=true&theme=radical&include_all_commits=true"/>
 
 </div>
 
