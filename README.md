@@ -56,7 +56,7 @@
 <div align="center">
    
    <h3 style="font-size: 25px;">🤖 Programming Languages</h3>
-   
+
   <img align="center" alt="HTML" height="50" width="70" src="https://img.shields.io/badge/HTML-239120?style=for-the-badge&logo=html5&logoColor=white">
   <img align="center" alt="CSS" height="50" width="70" src="https://img.shields.io/badge/CSS-239120?&style=for-the-badge&logo=css3&logoColor=white">
   <img align="center" alt="JavaScript" height="50" width="70" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
