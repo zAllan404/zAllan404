@@ -35,7 +35,7 @@
 
 <!-- Socials Medias-->
 <div align="center">
-   <h3>Tools</h3>
+<h3>Social medias</h3>
    
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@zAllan404)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/allan-dantas-abreu-9b7007455/)
