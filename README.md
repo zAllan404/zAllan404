@@ -28,7 +28,7 @@
 <details align="center">
   <summary>👨‍💻 More about me</summary>
 
-  - 😃 I'm 15 years old and currently living in Brazil. I'm an intermediate English speaker and a beginner in Japanese. I enjoy learning new things, taking on different challenges, and overcoming my own limits. I'm always looking for opportunities to grow, improve, and become a better version of myself! \o/
+  - 😃 I'm 15 years old and currently living in Brazil. I'm an intermediate English speaker and a beginner in Japanese. I enjoy learning new things, taking on different challenges, and overcoming my own limits. I'm always looking for opportunities to grow, improve, and become a better version of myself!
 
   - 🧘 In my free time, I enjoy watching anime, TV series, videos, and sleeping. I believe that our personal interests contribute to a more refined perception of things and problem-solving.
 </details>
