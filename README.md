@@ -1,13 +1,13 @@
 <!--Title-->
 <div align="center">
    <a href="#"">
-            <h1>
-                <img src="https://github.com/zAllan404/zAllan404/blob/main/victini.webp" height=50px alt="Victini">
-                <img src ="https://github.com/zAllan404/zAllan404/blob/main/pikachu.webp" height=50px alt="Pikachu">
-                 <img src="https://readme-typing-svg.demolab.com?font=Cascadia+Code&pause=1000&color=FFF95B&width=435&lines=Hello%2C+my+name+is+Allan+%3A%29;A+very+warm+welcome+to+my+profile+%3AD)](https://git.io/typing-svg" height=50px alt="Welcome">
-                <img src ="https://github.com/zAllan404/zAllan404/blob/main/pikachu.webp" height=50px alt="Pikachu">
-                <img src="https://github.com/zAllan404/zAllan404/blob/main/victini.webp" height=50px alt="Victini">
-            </h1>
+         <h1 align="center">
+    <img src="https://github.com/zAllan404/zAllan404/blob/main/victini.webp" height="50px" alt="Victini">
+    <img src="https://github.com/zAllan404/zAllan404/blob/main/pikachu.webp" height="50px" alt="Pikachu">
+    <img src="https://readme-typing-svg.demolab.com?font=Cascadia+Code&size=30&pause=1000&color=FFF95B&center=true&vCenter=true&width=600&lines=Hello%2C+my+name+is+Allan+%3A%29;A+very+warm+welcome+to+my+profile+%3AD" alt="Welcome">
+    <img src="https://github.com/zAllan404/zAllan404/blob/main/pikachu.webp" height="50px" alt="Pikachu">
+    <img src="https://github.com/zAllan404/zAllan404/blob/main/victini.webp" height="50px" alt="Victini">
+</h1>
         </a>
 </div>
 
