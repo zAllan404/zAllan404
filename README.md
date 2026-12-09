@@ -59,10 +59,10 @@
 ---
 
 <!-- GitHub Stats -->
-<h3>🐈‍⬛ GitHub Stats</h3>
+<h3 align="center">🐈‍⬛ GitHub Stats</h3>
 
-<img height="220em" src="https://github-stats-extended.vercel.app/api?username=zAllan404&show_icons=true&theme=radical&include_all_commits=true"/>
-<img height="158em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=zAllan404&layout=compact&theme=radical"/>
+<img align="center" height="220em" src="https://github-stats-extended.vercel.app/api?username=zAllan404&show_icons=true&theme=radical&include_all_commits=true"/>
+<img align="center" height="158em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=zAllan404&layout=compact&theme=radical"/>
 
 <!-- Skills: Programming Languages -->
 <div align="center">
