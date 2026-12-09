@@ -63,7 +63,7 @@
 
 <p align="center">
   <img height="220" align="middle" src="./profile/stats.svg"/>
-  <img height="158" align="middle" src="./profile/top-langs.svg"/>
+  <img height="198" align="middle" src="./profile/top-langs.svg"/>
 </p>
 
 <!-- Skills: Programming Languages -->
