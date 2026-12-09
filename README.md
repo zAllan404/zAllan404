@@ -63,6 +63,7 @@
 
 <p align="center">
   <img height="200em" align="middle" src="./profile/stats.svg"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <img height="120em" align="middle" src="./profile/top-langs.svg"/>
 </p>
 
