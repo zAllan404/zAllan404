@@ -62,9 +62,9 @@
 <h3 align="center">🐈‍⬛ GitHub Stats</h3>
 
 <p align="center">
-  <img height="200em" align="middle" src="./profile/stats.svg"/>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="120em" align="middle" src="./profile/top-langs.svg"/>
+  <img width="47%" align="middle" src="./profile/stats.svg"/>
+  &nbsp;&nbsp;
+  <img width="47%" align="middle" src="./profile/top-langs.svg"/>
 </p>
 
 <!-- Skills: Programming Languages -->
