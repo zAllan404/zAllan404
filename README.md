@@ -61,10 +61,18 @@
 <!-- GitHub Stats -->
 <h3 align="center">🐈‍⬛ GitHub Stats</h3>
 
-<p align="center">
-  <img height="180" src="./profile/stats.svg"/>
-  <img height="118" src="./profile/top-langs.svg"/>
-</p>
+<div align="center">
+  <img
+    height="180em"
+    align="middle"
+    src="https://github-stats-extended.vercel.app/api?username=zAllan404&show_icons=true&theme=radical&include_all_commits=true"
+  />
+  <img
+    height="118em"
+    align="middle"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=zAllan404&layout=compact&theme=radical"
+  />
+</div>
 
 <!-- Skills: Programming Languages -->
 <div align="center">
