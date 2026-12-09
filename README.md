@@ -64,7 +64,7 @@
 <p align="center">
   <img width="47%" align="middle" src="./profile/stats.svg"/>
   &nbsp;&nbsp;
-  <img width="37%" align="middle" src="./profile/top-langs.svg"/>
+  <img width="42%" align="middle" src="./profile/top-langs.svg"/>
 </p>
 
 <!-- Skills: Programming Languages -->
