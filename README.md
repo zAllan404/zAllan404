@@ -60,13 +60,19 @@
 
 <!-- GitHub Stats -->
 <div align="center">
-  <h3>🐈‍⬛ GitHub Stats</h3>
-
-<img height="220em" src="https://github-stats-extended.vercel.app/api?username=zAllan404&show_icons=true&theme=radical&include_all_commits=true"/>
-<img height="158em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=zAllan404&layout=compact&theme=radical"/>
-
+  <table>
+    <tr>
+      <td>
+        <img height="180em"
+          src="https://github-readme-stats.vercel.app/api?username=zAllan404&show_icons=true&theme=radical&include_all_commits=true"/>
+      </td>
+      <td>
+        <img height="180em"
+          src="https://github-readme-stats.vercel.app/api/top-langs/?username=zAllan404&layout=compact&theme=radical"/>
+      </td>
+    </tr>
+  </table>
 </div>
-
 ---
 
 <!-- Skills: Programming Languages -->
