@@ -62,9 +62,11 @@
 <h3 align="center">🐈‍⬛ GitHub Stats</h3>
 
 <p align="center">
-  <img height="170" align="center" src="https://github-stats-extended.vercel.app/api?username=zAllan404&show_icons=true&theme=radical&include_all_commits=true"/>
+  <img height="220" align="center"
+    src="https://github-stats-extended.vercel.app/api?username=zAllan404&show_icons=true&theme=radical&include_all_commits=true"/>
 
-  <img height="220" align="center" src="https://github-stats-extended.vercel.app/api/top-langs/?username=zAllan404&layout=compact&theme=radical"/>
+  <img align="center"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=zAllan404&layout=normal&langs_count=8&theme=radical"/>
 </p>
 
 <!-- Skills: Programming Languages -->
