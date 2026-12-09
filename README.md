@@ -63,7 +63,7 @@
 
 <div align="center">
   <img height="180em" src="https://github-stats-extended.vercel.app/api?username=zAllan404&show_icons=true&theme=radical&include_all_commits=true"/>
-  <img  align="start" height="118em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=zAllan404&layout=compact&theme=radical"/>
+  <img  align="end" height="118em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=zAllan404&layout=compact&theme=radical"/>
 </div>
 
 <!-- Skills: Programming Languages -->
